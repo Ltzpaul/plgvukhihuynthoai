@@ -1,0 +1,25 @@
+name: EchoingSword
+version: 1.0.1
+main: com.peacemc.echoingsword.EchoingSwordPlugin
+api-version: '1.21'
+depend:
+  - ItemsAdder
+softdepend:
+  - LTZCore
+authors:
+  - PeaceMC
+description: Legendary Echoing Sword weapon plugin using ItemsAdder CustomStack API.
+
+commands:
+  echoingsword:
+    description: Manage, give, reload, or verify the legendary Echoing Sword
+    usage: /echoingsword [give <player> | verify | reload]
+    permission: echoingsword.admin
+
+permissions:
+  echoingsword.admin:
+    description: Allows giving, verifying, and reloading EchoingSword
+    default: op
+  echoingsword.use:
+    description: Allows using the Resonant Slash ability
+    default: true

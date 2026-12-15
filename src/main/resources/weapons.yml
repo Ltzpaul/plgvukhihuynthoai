@@ -1,0 +1,45 @@
+# EchoingSword Weapon & Ability Definition
+
+weapon:
+  itemsadder-id: "peacemc:deka_weapons_warden_echoing_sword"
+  pdc-id: "ECHOING_SWORD"
+  display-name: "&b&l✦ ECHOING SWORD"
+  rarity: "&bLEGENDARY"
+  lore:
+    - "&bLEGENDARY"
+    - ""
+    - "&7A forgotten relic of the Deep."
+    - "&7Its blade carries the echoes"
+    - "&7of an ancient Warden."
+    - ""
+    - "&b✦ SPECIAL ABILITY"
+    - "&fResonant Slash"
+    - ""
+    - "&7Release a wave of echoing energy."
+    - "&7Damage: &b4 HP"
+    - "&7Range: &b5 blocks"
+    - "&7Cooldown: &b12 seconds"
+
+crafting:
+  enabled: true
+  shape:
+    - "ESE"
+    - "INI"
+    - " E "
+  ingredients:
+    E: "ECHO_SHARD"
+    S: "SCULK_CATALYST"
+    I: "NETHERITE_INGOT"
+    N: "NETHERITE_SWORD"
+
+ability:
+  resonant-slash:
+    enabled: true
+    max-range: 5.0
+    max-targets: 3
+    damage: 4.0
+    cooldown-seconds: 12.0
+    hit-radius: 1.25
+    step-size: 0.5
+    knockback-strength: 0.55
+    knockback-vertical: 0.25

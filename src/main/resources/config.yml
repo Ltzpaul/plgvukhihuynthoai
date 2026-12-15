@@ -1,0 +1,17 @@
+# EchoingSword General Configuration
+
+settings:
+  # Automatically re-register the crafting recipe whenever ItemsAdder reloads data (/iazip / /iareload)
+  re-register-recipe-on-ia-reload: true
+
+  # Action bar refresh rate in server ticks (5 ticks = 0.25s)
+  actionbar-update-ticks: 5
+
+  # Show a ready indicator in the action bar when cooldown finishes while holding the sword
+  show-ready-actionbar: true
+
+  # Protection integration behavior:
+  # All ability damage routes through standard Bukkit LivingEntity#damage(double, Entity),
+  # firing EntityDamageByEntityEvent so region/SafeZone plugins can cancel hits.
+  # LTZCore direct API calls are NOT assumed without an inspected LTZCore JAR/API.
+  respect-damage-events: true

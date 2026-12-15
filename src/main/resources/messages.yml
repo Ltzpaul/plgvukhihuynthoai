@@ -1,0 +1,17 @@
+# EchoingSword Messages Configuration (supports '&' color codes)
+
+prefix: "&9✦ &bEchoingSword &8» &r"
+
+ability:
+  cooldown: "&9✦ &bResonant Slash &7Cooldown: &f{seconds}s"
+  ready: "&b✦ &fResonant Slash &bREADY &7[Sneak + Right-Click]"
+  blocked: "&9✦ &bResonant Slash &7was blocked by zone protection."
+
+commands:
+  no-permission: "&cYou do not have permission to execute this command."
+  usage: "&cUsage: /echoingsword [give <player> | verify | reload]"
+  player-not-found: "&cPlayer not found: &f{player}"
+  specify-player: "&cSpecify a target player: /echoingsword give <player>"
+  model-missing: "&cItemsAdder model &f{id} &cis not loaded."
+  granted: "&b✦ &fGranted &b&lECHOING SWORD &fto &b{player}&f."
+  reloaded: "&b✦ &fReloaded EchoingSword configs and re-synced ItemsAdder recipe."
