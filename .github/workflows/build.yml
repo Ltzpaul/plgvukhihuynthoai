@@ -22,7 +22,7 @@ jobs:
           cache: maven
 
       - name: Build JAR
-        run: mvn clean package
+run: mvn --batch-mode --no-transfer-progress package
 
       - uses: actions/upload-artifact@v4
         with:
